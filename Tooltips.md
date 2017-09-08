@@ -61,15 +61,15 @@ export class SomeComponent implements AfterViewInit, OnDestroy {
 
 You can specify the following Bootstrap options either in `nzbTooltipOptions` or as `data-` attributes:
 
-- `animation?: boolean`;
-- `container?: string|HTMLElement|false`;
-- delay?: number|{show: number, hide: number};
-- html?: boolean;
-- placement?: string|((popEl:HTMLElement, targetEl: HTMLElement) => string);
-- template?: string;
-- trigger?: string;
-- offset?: number|string;
-- fallbackPlacement?: string|any[];
+- `animation?: boolean`
+- `container?: string|HTMLElement|false`
+- `delay?: number|{show: number, hide: number}`
+- `html?: boolean`
+- `placement?: string|((popEl:HTMLElement, targetEl: HTMLElement) => string)`
+- `template?: string`
+- `trigger?: string`
+- `offset?: number|string`
+- `fallbackPlacement?: string|any[]`
 
   animateOnDestroy?: boolean = true
 
