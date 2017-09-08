@@ -59,7 +59,7 @@ export class SomeComponent implements AfterViewInit, OnDestroy {
 - `nzbTooltipTitle: TemplateRef` Optional.
 - `nzbTooltipOptions: any` Optional.
 
-You can specify the following Bootstrap options either in `nzbTooltipOptions` or as `data-` attributes:
+You can specify the following Bootstrap [tooltip options] either in `nzbTooltipOptions` or as `data-` attributes:
 
 - `animation?: boolean`
 - `container?: string|HTMLElement|false`
@@ -104,3 +104,4 @@ The directive wraps the following native Bootstrap [tooltip methods]:
 
 [tooltip methods]:https://getbootstrap.com/docs/4.0/components/tooltips/#methods
 [tooltip events]:https://getbootstrap.com/docs/4.0/components/tooltips/#events
+[tooltip options]:https://getbootstrap.com/docs/4.0/components/tooltips/#options
