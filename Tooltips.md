@@ -54,10 +54,10 @@ export class SomeComponent implements AfterViewInit, OnDestroy {
   }
 }
 ```
-## Inputs
+## Options
 
-- `nzbTooltipTitle: TemplateRef` Optional. 
-- `nzbTooltipOptions: any` Optional. 
+- `nzbTooltipTitle: TemplateRef` Optional.
+- `nzbTooltipOptions: any` Optional.
 
 You can specify the following Bootstrap options either in `nzbTooltipOptions` or as `data-` attributes:
 
@@ -71,15 +71,16 @@ You can specify the following Bootstrap options either in `nzbTooltipOptions` or
 - `offset?: number|string`
 - `fallbackPlacement?: string|any[]`
 
-  animateOnDestroy?: boolean = true
+In addition, you can specify whether or not the tooltip animates to hidden when its target is destroyed:
+- `animateOnDestroy?: boolean = true`
 
 ## Methods
 
 The directive wraps the following native Bootstrap methods:
 
 - `show(): void`
-- `hide(): void` 
-- `toggle(): void` 
+- `hide(): void`
+- `toggle(): void`
 - `enable(): void`
 - `disable(): void`
 - `toggleEnabled(): void`
@@ -88,9 +89,14 @@ The directive wraps the following native Bootstrap methods:
 ## Properties
 
 - `status: Observable<string>`
+   - uninitialized
+   - show
+   - shown
+   - hide
+   - hidden
 - `enabled: Observable<boolean>`
 - `events: Observable<Event>` The native Bootstrap tooltip events:
-   - `show.bs.tooltip`
-   - `shown.bs.tooltip`
-   - `hide.bs.tooltip`
-   - `hidden.bs.tooltip`
+   - show.bs.tooltip
+   - shown.bs.tooltip
+   - hide.bs.tooltip
+   - hidden.bs.tooltip
