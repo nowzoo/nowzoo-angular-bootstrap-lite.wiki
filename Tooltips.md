@@ -76,7 +76,7 @@ In addition, you can specify whether or not the tooltip animates to hidden when 
 
 ## Methods
 
-The directive wraps the following native Bootstrap methods:
+The directive wraps the following native Bootstrap [tooltip methods]:
 
 - `show(): void`
 - `hide(): void`
@@ -102,4 +102,5 @@ The directive wraps the following native Bootstrap methods:
    - hidden.bs.tooltip
 
 
+[tooltip methods]:https://getbootstrap.com/docs/4.0/components/tooltips/#methods
 [tooltip events]:https://getbootstrap.com/docs/4.0/components/tooltips/#events
