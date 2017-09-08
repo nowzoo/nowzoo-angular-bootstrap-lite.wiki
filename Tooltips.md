@@ -23,7 +23,7 @@ Fancier: use `nzbTooltipTitle` with `ng-template` to interpolate variables
 </ng-template>
 ```
 ```ts
-export class TooltipsComponent implements AfterViewInit, OnDestroy {
+export class SomeComponent implements AfterViewInit, OnDestroy {
   @ViewChild('tooltipInstance') tooltipInstance: NzbTooltipDirective;
   shownFor: number = 0;
   private sub: Subscription;
