@@ -88,7 +88,7 @@ The directive wraps the following native Bootstrap methods:
 
 ## Properties
 
-- `status: Observable<string>`
+- `status: Observable<string>` One of:
    - uninitialized
    - show
    - shown
@@ -100,3 +100,4 @@ The directive wraps the following native Bootstrap methods:
    - shown.bs.tooltip
    - hide.bs.tooltip
    - hidden.bs.tooltip
+- `data: any` The Bootstrap tooltip data (`$el.data('bs.tooltip')`). Use this 
