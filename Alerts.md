@@ -1,5 +1,3 @@
-# Alerts
-
 [Examples](https://nowzoo.github.io/nowzoo-angular-bootstrap-lite/alerts)
 
 Use the `nzbAlert` selector in native Bootstrap alert markup.  This creates an instance of `NzbAlertDirective`, with an API that closely follows the native Bootstrap implementation. Notes:
