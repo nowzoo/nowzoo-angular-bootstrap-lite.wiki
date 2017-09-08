@@ -3,7 +3,7 @@
 - `exportAs: 'nzbAlert'`
 - [Examples](https://nowzoo.github.io/nowzoo-angular-bootstrap-lite/alerts)
 
-Use the `nzbAlert` selector in native Bootstrap alert markup.  This creates an instance of `NzbAlertDirective`, with an API that closely follows the native Bootstrap implementation. Notes:
+Use the `nzbAlert` selector with native Bootstrap alert markup.  This creates an instance of `NzbAlertDirective`, with an API that closely follows the native Bootstrap implementation. Notes:
 
 - Bootstrap removes the alert markup when the modal is closed. The library does not change this behavior,
 but it does provide an `open` method that reinserts the original markup into the DOM &mdash; showing the alert again.
