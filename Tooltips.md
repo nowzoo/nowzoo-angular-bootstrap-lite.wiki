@@ -45,8 +45,6 @@ export class SomeComponent implements AfterViewInit, OnDestroy {
           break;
       }
     });
-
-
   }
   ngOnDestroy() {
     if (this.interval) {
@@ -59,3 +57,5 @@ export class SomeComponent implements AfterViewInit, OnDestroy {
 ## Inputs
 
 `nzbTooltipTitle: TemplateRef` Optional. 
+
+`nzbTooltipOptions: any` Optional. 
