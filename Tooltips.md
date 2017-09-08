@@ -95,9 +95,11 @@ The directive wraps the following native Bootstrap methods:
    - hide
    - hidden
 - `enabled: Observable<boolean>`
-- `events: Observable<Event>` The native Bootstrap tooltip events:
+- `events: Observable<Event>` The native Bootstrap [tooltip events]:
    - show.bs.tooltip
    - shown.bs.tooltip
    - hide.bs.tooltip
    - hidden.bs.tooltip
-- `data: any` The Bootstrap tooltip data (`$el.data('bs.tooltip')`). Use this 
+
+
+[tooltip events](https://getbootstrap.com/docs/4.0/components/tooltips/#events)
