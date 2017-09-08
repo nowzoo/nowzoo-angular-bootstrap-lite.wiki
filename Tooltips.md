@@ -56,6 +56,27 @@ export class SomeComponent implements AfterViewInit, OnDestroy {
 ```
 ## Inputs
 
-`nzbTooltipTitle: TemplateRef` Optional. 
+- `nzbTooltipTitle: TemplateRef` Optional. 
+- `nzbTooltipOptions: any` Optional. 
 
-`nzbTooltipOptions: any` Optional. 
+## Methods
+
+The directive wraps the following native Bootstrap methods:
+
+- `show(): void`
+- `hide(): void` 
+- `toggle(): void` 
+- `enable(): void`
+- `disable(): void`
+- `toggleEnabled(): void`
+- `update(): void`
+
+## Properties
+
+- `status: Observable<string>`
+- `enabled: Observable<boolean>`
+- `events: Observable<Event>` The native Bootstrap tooltip events:
+   - `show.bs.tooltip`
+   - `shown.bs.tooltip`
+   - `hide.bs.tooltip`
+   - `hidden.bs.tooltip`
