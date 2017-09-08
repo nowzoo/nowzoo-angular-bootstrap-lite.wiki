@@ -1,3 +1,8 @@
+- `NzbCarouselDirective` [code](https://github.com/nowzoo/nowzoo-angular-bootstrap-lite/blob/master/src/carousel/nzb-carousel.directive.ts)
+- `selector: '[nzbCarousel]'`
+- `exportAs: 'nzbCarousel'`
+- [Examples](https://nowzoo.github.io/nowzoo-angular-bootstrap-lite/carousels)
+
 Use the `nzbCarousel` directive in native Bootstrap carousel markup.  This creates an instance of `NzbCarouselDirective`, with an API that closely follows the native API, with some useful additions.
 
 ## Options
