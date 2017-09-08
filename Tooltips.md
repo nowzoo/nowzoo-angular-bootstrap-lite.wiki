@@ -102,4 +102,4 @@ The directive wraps the following native Bootstrap methods:
    - hidden.bs.tooltip
 
 
-[tooltip events](https://getbootstrap.com/docs/4.0/components/tooltips/#events)
+[tooltip events]:https://getbootstrap.com/docs/4.0/components/tooltips/#events
